@@ -1,6 +1,6 @@
 ## Hi, I'm Mk 👋
 
-I build products end to end, from the idea and design to iOS, web and backend code, with AI where it actually helps.
+I build products end to end, from the idea and design to iOS, Android, web and backend code, with AI where it actually helps.
 
 ### Projects
 
