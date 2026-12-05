@@ -1,4 +1,4 @@
-## Hi, I'm Mk 👋
+## Hi, I'm Moazam 👋
 
 I take problems people put up with every day and turn them into products: I work out who has the problem, decide what to build and what to leave out, design it, and build it. AI is used where it helps, and the cost is measured.
 
