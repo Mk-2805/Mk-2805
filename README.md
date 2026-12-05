@@ -1,15 +1,17 @@
 ## Hi, I'm Mk 👋
 
-I build products end to end, from the idea and design to iOS, Android, web and backend code, with AI where it actually helps.
+I take problems people put up with every day and turn them into products: I work out who has the problem, decide what to build and what to leave out, design it, and build it. AI is used where it helps, and the cost is measured.
+
+Each project has a working product spec (the problem, goals, options I considered, open decisions and known issues) alongside the screens.
 
 ### Projects
 
-| | |
-|---|---|
-| 🍳 **[DishDate](https://github.com/Mk-2805/dishdate-showcase)** | iPhone app that turns recipes saved from TikTok and Instagram into planned meals, with reminders, a merged shopping list, cook mode and an AI cooking helper. *SwiftUI, SwiftData, Cloudflare Workers, Claude API · 181 tests* |
-| 🎉 **[Word Rush](https://github.com/Mk-2805/word-rush-showcase)** | Real-time multiplayer party game for iPhone and Android. *React Native (Expo), Cloudflare Durable Objects, WebSockets, TypeScript* |
-| 📈 **[Inbox Insights](https://github.com/Mk-2805/inbox-insights-showcase)** | Analytics for small businesses that sell through Instagram, Facebook and WhatsApp DMs. *React, Vite, Hono, SQLite* |
-| 🌱 **[Tend](https://github.com/Mk-2805/tend-showcase)** | Shared care journal for brothers and sisters looking after a parent: medicines given, visits and how they're doing, synced between phones and working offline. *React Native (Expo), Hono, SQLite, TypeScript · 32 tests* |
-| ✉️ **[Letterwise](https://github.com/Mk-2805/letterwise-showcase)** | Phone app that reads an official letter from a photo and explains it in plain words: what it is, whether you need to act and by when, with reminders and draft replies. *React Native (Expo), Cloudflare Workers, Claude API · 27 tests* |
+| | The problem | Where it stands |
+|---|---|---|
+| ✉️ **[Letterwise](https://github.com/Mk-2805/letterwise-showcase)** | People who struggle with official letters miss deadlines and get fined. Letterwise explains a letter from a photo: what it is, whether to act, and by when. | 20 of 20 test letters read correctly, about 8 seconds each. AI cost capped at about $12 a day |
+| 🌱 **[Tend](https://github.com/Mk-2805/tend-showcase)** | Siblings caring for a parent lose track in the group chat: who gave the tablets, and how Mum has been. Tend gives them one shared journal. | Shared journal working across three test accounts, including offline |
+| 🍳 **[DishDate](https://github.com/Mk-2805/dishdate-showcase)** | Recipes saved from TikTok and Instagram never get cooked. DishDate plans them into the week and reminds you what to buy the evening before. | Full iPhone app with 181 automated tests. AI helper about 1.2p a question |
+| 📈 **[Inbox Insights](https://github.com/Mk-2805/inbox-insights-showcase)** | Small shops that sell through DMs can't see who's waiting for a reply or which chats turn into sales. | Feasibility and competitor research done. Web app working on sample data, waiting for Meta approval |
+| 🎉 **[Word Rush](https://github.com/Mk-2805/word-rush-showcase)** | Party word games are slow to start, and fights over the rules stop the game. Word Rush puts the game on everyone's phone. | Fully playable on iPhone and Android. App store release is next |
 
-Source code for the apps is private. If you're hiring, get in touch and I'll share it.
+The source code for these apps is private. If you're hiring, get in touch and I'll share it along with the specs.
